@@ -16,7 +16,7 @@ Before contributing, install the following tools:
 Verify your Go version:
 
 ```bash
-go version   # should print go1.25.5 or newer
+go version   # should print go1.26.12 or newer
 ```
 
 Clone the repository and download dependencies:
